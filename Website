@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Windpark Zukunft</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #e8f5e9, #ffffff);
+}
+
+/* HEADER */
+header {
+    height: 70vh;
+    background: linear-gradient(rgba(0,80,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1400&q=60")
+    center/cover no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: fadeIn 2s ease-in;
+}
+
+header h1 {
+    font-size: 3em;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+/* BUTTON */
+.button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #2e7d32;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #1b5e20;
+}
+
+/* SECTIONS */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 1s forwards;
+}
+
+section:nth-of-type(1) { animation-delay: 0.2s; }
+section:nth-of-type(2) { animation-delay: 0.4s; }
+section:nth-of-type(3) { animation-delay: 0.6s; }
+section:nth-of-type(4) { animation-delay: 0.8s; }
+
+h2 {
+    color: #2e7d32;
+}
+
+/* LISTEN */
+ul {
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2e7d32;
+    color: white;
+    margin-top: 40px;
+}
+
+/* ANIMATIONEN */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🌍 Windpark Zukunft</h1>
+<p>Saubere Energie für eine nachhaltige Welt</p>
+<a class="button" href="#vorteile">Mehr erfahren</a>
+</header>
+
+<section id="vorteile">
+<h2>🌱 Vorteile</h2>
+<ul>
+<li>Reduziert CO₂-Emissionen deutlich</li>
+<li>Erneuerbare und unendliche Energiequelle</li>
+<li>Schafft Arbeitsplätze in der Region</li>
+<li>Stärkt die lokale Wirtschaft</li>
+<li>Verringert Abhängigkeit von fossilen Energien</li>
+</ul>
+</section>
+
+<section>
+<h2>⚖️ Bedenken & Lösungen</h2>
+<ul>
+<li><b>Lärm:</b> moderne Windräder sind sehr leise</li>
+<li><b>Natur:</b> Eingriffe werden ausgeglichen</li>
+<li><b>Tiere:</b> Schutzmaßnahmen und Abschaltzeiten</li>
+<li><b>Landschaft:</b> sichtbar, aber klimafreundlich wichtig</li>
+<li><b>Kosten:</b> teuer am Anfang, aber langfristig günstig</li>
+</ul>
+</section>
+
+<section>
+<h2>📊 Warum Windenergie?</h2>
+<p>
+Der Klimawandel schreitet schnell voran. Windenergie gehört zu den wichtigsten Lösungen,
+um CO₂ zu reduzieren und eine nachhaltige Zukunft zu sichern.
+</p>
+</section>
+
+<section>
+<h2>🌍 Fazit</h2>
+<p>
+Windparks sind ein wichtiger Schritt in Richtung Zukunft:
+umweltfreundlich, wirtschaftlich sinnvoll und langfristig notwendig.
+</p>
+</section>
+
+<footer>
+<p>Gemeinsam für eine nachhaltige Zukunft 🌱</p>
+</footer>
+
+</body>
+</html>
